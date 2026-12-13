@@ -1,0 +1,6 @@
+.panel{margin:24px 0;padding:18px;background:var(--surface);border:1px solid var(--line);border-radius:14px;overflow:auto}
+.panel summary{cursor:pointer;font-size:16px;font-weight:700}
+.panel p{color:var(--muted);max-width:74ch;margin:12px 0}
+.panel table{width:100%;border-collapse:collapse}
+.panel :is(td,th){padding:10px 6px;border-bottom:1px solid var(--line);text-align:right;font-variant-numeric:tabular-nums}
+.panel th:first-child{text-align:left}
